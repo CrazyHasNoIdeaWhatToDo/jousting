@@ -1,0 +1,74 @@
+Sound sources for Jousting Tournament
+=====================================
+Every recording below is CC0 (public domain): free to use, change and sell with, no credit needed.
+This list is only here so you can prove where they came from.
+
+Instruments (all the fanfares are original tunes played with these)
+- VSCO 2 Community Edition by Versilian Studios / Sam Gossner (github.com/sgossner/VSCO-2-CE)
+- Versilian Community Sample Library (github.com/sgossner/VCSL)
+
+Packs from opengameart.org, all CC0
+- 75 CC0 breaking / falling / hit sfx, 80 CC0 RPG SFX, 100 CC0 SFX #2
+- 35 wooden cracks/hits/destructions
+- 10 Impact/Shield Blocks, 20 Sword Sound Effects
+- Wood and Metal Sound Effects: Volume 2
+- Fantasy Accessory SFX Library, Fantasy Weapons and Apparel SFX Library
+
+Single recordings from freesound.org (CC0, taken from the FSD50K collection)
+- Paardengetrappel.001(13).wav by kupper (freesound.org/s/23500)
+- Sighs2_ses1.wav by freesound (freesound.org/s/25281)
+- meow9.wav by freemaster2 (freesound.org/s/66518)
+- aww.wav by phmiller42 (freesound.org/s/124996)
+- CricketFallEveningNov2011.wav by kvgarlic (freesound.org/s/134772)
+- Squelch_4.wav by Adam_N (freesound.org/s/148972)
+- Horse_Whinny.wav by foxen10 (freesound.org/s/149024)
+- SRS_Foley_Horse_Galloping.wav by StephenSaldanha (freesound.org/s/165532)
+- Wood Crack 1 by corkscr3w (freesound.org/s/183453)
+- Women and Girls Cheering.flac by qubodup (freesound.org/s/184416)
+- human grunts 2 by Halgrimm (freesound.org/s/218894)
+- cheering and clapping crowd 2 by AlaskaRobotics (freesound.org/s/221567)
+- Chicken - Buck 4 - 96kHz.wav by JarredGibb (freesound.org/s/233095)
+- Rooster - Crow 2 - 96kHz.wav by JarredGibb (freesound.org/s/233160)
+- thunder 3 by greenvwbeetle (freesound.org/s/240791)
+- Cat Meow1.wav by steffcaffrey (freesound.org/s/262312)
+- Audience_Laughing51.wav by Alcappuccino (freesound.org/s/262982)
+- Audience_laughing50.wav by Alcappuccino (freesound.org/s/262983)
+- BerlinGameScene.com Crowd Cheer 4 by BerlinGameScene (freesound.org/s/267246)
+- BerlinGameScene.com Crowd Cheer 2 by BerlinGameScene (freesound.org/s/267248)
+- 3 Men Cheering by jbeetle (freesound.org/s/274510)
+- Horse Breathing.wav by metaepitome (freesound.org/s/275388)
+- Crowd Oooh.wav by Adam_N (freesound.org/s/324890)
+- Crowd gasp.wav by Adam_N (freesound.org/s/324895)
+- big thud2.wav by Reitanna (freesound.org/s/332668)
+- Boo 1 very angry.wav by jayfrosting (freesound.org/s/333391)
+- Boo 6 Get Off the Stage.wav by jayfrosting (freesound.org/s/333392)
+- Gasp 2 with wonder.wav by jayfrosting (freesound.org/s/333398)
+- Cheer 2.wav by jayfrosting (freesound.org/s/333404)
+- Cheer 1 short.wav by jayfrosting (freesound.org/s/333405)
+- Gasp 1 with surprise.wav by jayfrosting (freesound.org/s/333412)
+- Generic Crowd Noise by SoundsAreGr8 (freesound.org/s/340928)
+- Body fall_04.wav by Adam_N (freesound.org/s/346692)
+- horse's whinny by Kubuzz (freesound.org/s/347036)
+- Large Animal Running by benjaminharveydesign (freesound.org/s/350423)
+- Applause 2.wav by nc3studios08 (freesound.org/s/354037)
+- rip of a rotten bough, close up, H6.wav by Bini_trns (freesound.org/s/354097)
+- Frog croaking sound effect by betterchinese (freesound.org/s/354132)
+- splat2.ogg by gprosser (freesound.org/s/361030)
+- frog croak.wav by benjibeastr (freesound.org/s/377109)
+- Horse Galopp Race Pferderennen 01 .mp3 by taddeo67 (freesound.org/s/392235)
+- thunder2.aif by sophoclesarvanitis (freesound.org/s/394070)
+- Haaaa Epiphany Choir by daalvinz (freesound.org/s/394226)
+- Sword Movement Single 3 by deleted_user_6479820 (freesound.org/s/395264)
+- Sword Movement Single 2 by deleted_user_6479820 (freesound.org/s/395265)
+- Blackbird in Spring by waxsocks (freesound.org/s/397061)
+- Crowd Waiting Menin Gate 2016.wav by Stitlown (freesound.org/s/399070)
+- EvilManLaugh.wav by bbakersvoice (freesound.org/s/400503)
+- Simple Swoosh_27.wav by s-cheremisinov (freesound.org/s/402204)
+- Simple Swoosh_04.wav by s-cheremisinov (freesound.org/s/402238)
+- splatter.wav by MattLeschuck (freesound.org/s/402402)
+- Roar.wav by waxsocks (freesound.org/s/410343)
+- WindWhistle2.wav by ciaranm758 (freesound.org/s/422865)
+- Thunder big (wav) by s-light (freesound.org/s/427417)
+- Rain knocking on the window sill - downpour .wav by crazyadamos (freesound.org/s/427549)
+
+Music: made by the shop owner.
